@@ -2,27 +2,27 @@
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>鹈鹕骑车</title>
   <style>
     body {
-      margin: 0;
-      overflow: hidden;
-      background-color: #87CEEB; /* 天空蓝背景 */
       display: flex;
       justify-content: center;
       align-items: center;
       height: 100vh;
+      margin: 0;
+      background-color: #f0f4f8;
     }
-    canvas {
-      display: block;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    img {
+      max-width: 100%; /* 手机屏幕上也能自适应缩小，且保持矢量清晰 */
+      height: auto;
       border-radius: 8px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.15);
     }
   </style>
 </head>
 <body>
-  <canvas id="scene" width="800" height="450"></canvas>
-  <script src="script.js"></script>
+
+  <img src="pelican.svg" alt="鹈鹕骑自行车动画">
+
 </body>
 </html>
