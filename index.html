@@ -3,30 +3,26 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>UTC 时钟</title>
+  <title>鹈鹕骑车</title>
   <style>
     body {
+      margin: 0;
+      overflow: hidden;
+      background-color: #87CEEB; /* 天空蓝背景 */
       display: flex;
-      flex-direction: column;
       justify-content: center;
       align-items: center;
       height: 100vh;
-      margin: 0;
-      font-family: system-ui, -apple-system, sans-serif;
-      background-color: #0d1117;
-      color: #e6edf3;
     }
-    #utc-clock {
-      font-size: 2.5rem;
-      font-family: monospace;
-      margin-top: 10px;
+    canvas {
+      display: block;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      border-radius: 8px;
     }
   </style>
 </head>
 <body>
-  <div>当前 UTC（时区 0）时间</div>
-  <div id="utc-clock">加载中...</div>
-
+  <canvas id="scene" width="800" height="450"></canvas>
   <script src="script.js"></script>
 </body>
 </html>
